@@ -1,0 +1,14 @@
+decContext.o: decContext.c ../../hplib/hpgcc49.h ../../hplib/hpconio.h \
+  ../../hplib/hpstdlib.h ../../hplib/hpsys.h ../../hplib/kos.h \
+  ../../hplib/hpctype.h ../../hplib/hpkeyb49.h ../../hplib/hpmath.h \
+  ../../hplib/hpscreen.h ../../hplib/hpstdio.h ../../hplib/hpstring.h \
+  ../../hplib/hptime.h ../../hplib/syscall.h ../../hplib/saturn.h \
+  ../../hplib/satdir.h ../decContext.h ../../hplib/stdint.h \
+  ../../hplib/signal.h ../decNumberLocal.h
+decNumber.o: decNumber.c ../../hplib/hpgcc49.h ../../hplib/hpconio.h \
+  ../../hplib/hpstdlib.h ../../hplib/hpsys.h ../../hplib/kos.h \
+  ../../hplib/hpctype.h ../../hplib/hpkeyb49.h ../../hplib/hpmath.h \
+  ../../hplib/hpscreen.h ../../hplib/hpstdio.h ../../hplib/hpstring.h \
+  ../../hplib/hptime.h ../../hplib/syscall.h ../../hplib/saturn.h \
+  ../../hplib/satdir.h ../decNumber.h ../decContext.h \
+  ../../hplib/stdint.h ../../hplib/signal.h ../decNumberLocal.h

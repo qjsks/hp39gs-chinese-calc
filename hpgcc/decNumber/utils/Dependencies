@@ -1,0 +1,77 @@
+bcd_alloc_add.o: bcd_alloc_add.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_alloc_mul.o: bcd_alloc_mul.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_alloc_number.o: bcd_alloc_number.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_alloc_sub.o: bcd_alloc_sub.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_get_coefficient.o: bcd_get_coefficient.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_set_maxdigits.o: bcd_set_maxdigits.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+bcd_zerotrim_str.o: bcd_zerotrim_str.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+sat_bcd2decNumber.o: sat_bcd2decNumber.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+sat_pick_bcd.o: sat_pick_bcd.c ../../hplib/hpgcc49.h \
+  ../../hplib/hpconio.h ../../hplib/hpstdlib.h ../../hplib/hpsys.h \
+  ../../hplib/kos.h ../../hplib/hpctype.h ../../hplib/hpkeyb49.h \
+  ../../hplib/hpmath.h ../../hplib/hpscreen.h ../../hplib/hpstdio.h \
+  ../../hplib/hpstring.h ../../hplib/hptime.h ../../hplib/syscall.h \
+  ../../hplib/saturn.h ../../hplib/satdir.h ../decNumber.h \
+  ../decContext.h ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+sat_pop_bcd.o: sat_pop_bcd.c ../../hplib/hpgcc49.h ../../hplib/hpconio.h \
+  ../../hplib/hpstdlib.h ../../hplib/hpsys.h ../../hplib/kos.h \
+  ../../hplib/hpctype.h ../../hplib/hpkeyb49.h ../../hplib/hpmath.h \
+  ../../hplib/hpscreen.h ../../hplib/hpstdio.h ../../hplib/hpstring.h \
+  ../../hplib/hptime.h ../../hplib/syscall.h ../../hplib/saturn.h \
+  ../../hplib/satdir.h ../decNumber.h ../decContext.h \
+  ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h
+sat_rcl_bcd.o: sat_rcl_bcd.c ../../hplib/hpgcc49.h ../../hplib/hpconio.h \
+  ../../hplib/hpstdlib.h ../../hplib/hpsys.h ../../hplib/kos.h \
+  ../../hplib/hpctype.h ../../hplib/hpkeyb49.h ../../hplib/hpmath.h \
+  ../../hplib/hpscreen.h ../../hplib/hpstdio.h ../../hplib/hpstring.h \
+  ../../hplib/hptime.h ../../hplib/syscall.h ../../hplib/saturn.h \
+  ../../hplib/satdir.h ../decNumber.h ../decContext.h \
+  ../../hplib/stdint.h ../../hplib/signal.h bcdutils.h

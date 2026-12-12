@@ -1,0 +1,30 @@
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi build-essential
+
+      - name: Show toolchain
+        run: arm-none-eabi-gcc --version
+
+      - name: Build HPGCC libraries
+        run: |
+          cd hpgcc
+          mkdir -p ../lib ../include ../elf2hp
+          make CC_TARGET=arm-none-eabi -j2 2>&1 | tail -80
+
+      - name: Check outputs
+        run: |
+          ls -la lib/ 2>/dev/null || true
+          ls -la include/ 2>/dev/null | head -30 || true
