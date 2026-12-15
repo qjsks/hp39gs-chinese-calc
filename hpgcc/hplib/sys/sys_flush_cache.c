@@ -59,8 +59,7 @@ static void __go_superv(int firstMVA,int lastMVA)
 	// THE COMPILER OPTIMIZES THIS CODE AWAY, BUT AT LEAST IT 
 	// DOES NOT ELIMINATE THE ENTIRE _flush_buf_handler FUNCTION.
 
-	register int fptr asm("r3");
-	fptr=(int)_flush_MVA;
+	/* modern gcc: 不再需要骗编译器取函数地址 */
 
 
 	// STANDARD CODE FROM HERE
