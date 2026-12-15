@@ -25,13 +25,13 @@ jobs:
         run: |
           cd hpgcc
           mkdir -p ../lib ../include
-          make CC_TARGET=arm-none-eabi -j2 2>&1 | tail -30
+          make CC_TARGET=arm-none-eabi 2>&1 | tail -50; test -f ../lib/libhplib.a
 
       - name: Build app
         run: |
           export PATH=$PWD:$PATH
           cd app
-          make TARGET=arm-none-eabi ELF2HP=../elf2hp 2>&1 | tail -40
+          make TARGET=arm-none-eabi ELF2HP=../elf2hp 2>&1 | tail -40; test -f app.hp
           ls -la *.hp 2>/dev/null || true
 
       - uses: actions/upload-artifact@v4
@@ -39,3 +39,4 @@ jobs:
           name: app-hp
           path: app/*.hp
           if-no-files-found: warn
+
