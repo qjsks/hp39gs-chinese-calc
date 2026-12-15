@@ -21,7 +21,7 @@ all: app.hp
 	$(CC) $(CFLAGS) -c $< -o $@
 
 app.elf: $(OBJ)
-	$(LD) $(OBJ) $(LDFLAGS) -o $@
+	$(CC) -nostartfiles -T $(HPGCC)/lib/MMUld.script -L$(HPGCC)/lib $(OBJ) -lwin -lggl -lhpg -lhplib -o $@
 
 app.hp: app.elf
 	$(ELF2HP) $< $@
