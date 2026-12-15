@@ -39,5 +39,5 @@ void SysCall() __attribute__((naked));
 
 void SysCall()
 {
-	asm("swi");
+	asm("swi #0");
 }
