@@ -115,7 +115,7 @@ static int key_poll(void) {
     return get_key();
 }
 
-static int event_handler(unsigned col, unsigned row) {
+int event_handler(unsigned col, unsigned row) {
     if ((col == 7 && row == 0) || (col == 4 && row == 6) || (col == 6 && row == 6))
         return KEY_EVENT_HOME;
     if (col == 7 && row == 1) { while (any_key_pressed); return KEY_EVENT_VIEWS; }
