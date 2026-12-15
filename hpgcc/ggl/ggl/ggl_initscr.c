@@ -15,5 +15,5 @@ srf->x=srf->y=0;
 
 void ggl_freescr()
 {
-	free(__gglorgaddr);
+	free((void *)__gglorgaddr);
 }
