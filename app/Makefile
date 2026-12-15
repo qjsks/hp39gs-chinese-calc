@@ -10,7 +10,7 @@ CFLAGS := -std=c99 -Wall -Os -I$(HPGCC)/include -I. \
 crt0.o: CFLAGS += -msingle-pic-base -fpic -mpic-register=r10 -msoft-float
 
 LDFLAGS := -L$(HPGCC)/lib -T $(HPGCC)/lib/MMUld.script \
-	-lwin -lggl -lhpg -lhplib -lgcc -lm
+	-lwin -lggl -lhpg -lhplib -lgcc
 
 SRC := main.c crt0.c hp39kbd.c
 OBJ := $(SRC:.c=.o)
