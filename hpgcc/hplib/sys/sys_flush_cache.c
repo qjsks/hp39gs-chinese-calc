@@ -66,7 +66,7 @@ static void __go_superv(int firstMVA,int lastMVA)
 
     asm volatile ("mov r2, #0x8000000");
     asm volatile ("add r2, r2, #8");
-    asm volatile ("adr r3, _flush_MVA");
+    asm volatile ("ldr r3, =_flush_MVA");
     asm volatile ("swp r3, r3, [r2]");
     asm volatile ("add lr, pc, #0");
     asm volatile ("swi #0");
