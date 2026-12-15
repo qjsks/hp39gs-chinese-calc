@@ -105,7 +105,7 @@ void scroll()
 }
 
 
-void putcon_stdscreen(c)
+void putcon_stdscreen(int c)
 {
 void *minif=get_minifont();
 
